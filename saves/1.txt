@@ -1,0 +1,13 @@
+PION,1,a,Blanc
+PION,1,b,Blanc
+PION,1,c,Blanc
+PION,1,d,Blanc
+FOU,8,e,Noir
+PION,1,e,Noir
+PION,1,f,Noir
+PION,1,g,Noir
+PION,1,h,Noir
+PION,2,a,Noir
+PION,5,b,Noir
+PION,6,b,Noir
+PION,7,b,Noir

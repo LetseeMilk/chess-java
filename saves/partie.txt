@@ -1,0 +1,7 @@
+PION,1,a,Blanc
+PION,1,b,Blanc
+PION,1,c,Blanc
+PION,1,d,Blanc
+PION,1,e,Blanc
+PION,1,f,Blanc
+PION,1,g,Blanc
